@@ -7,8 +7,8 @@
 // 1. STATE & PARAMETERS
 // ==========================================
 let supabaseClient = null;
-const supabaseUrl = 'https://dkzaqjvtjromwyebrkbo.supabase.co';
-const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRremFxanZ0anJvbXd5ZWJya2JvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA3Mjc0MzEsImV4cCI6MjA5NjMwMzQzMX0.FpCCycywS5diSuZxTaPp4uqFpEBrY4blFgHbMbdaX1Y';
+const supabaseUrl = 'https://fkvzqluatmaegorpckyt.supabase.co';
+const supabaseKey = 'sb_publishable_TMQomYYjQ6Z307CSkZOLpA_Huu9G3Wk';
 
 // Currency State Configuration
 const CURRENCIES = {
